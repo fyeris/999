@@ -1,0 +1,29 @@
+/* ここから下の2つは、動きに使う（消さない） */
+#input-error {
+    color: #c62828;
+}
+
+#keyword.error {
+    outline: 2px solid #c62828;
+}
+
+/* ここから下は、あなたの見た目（自由に書く） */
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    max-width: 640px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 10px;
+    background: #f8fafc;
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 1rem;
+}
